@@ -1,0 +1,6 @@
+# Local application data
+inventory.json
+
+# Python generated files
+__pycache__/
+*.py[cod]
