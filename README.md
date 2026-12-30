@@ -1,171 +1,53 @@
-# 📦 Inventory Management System (Python)
+# Inventory Management System
 
-A simple **command-line Inventory Management System** built using Python. This project allows users to manage products in an inventory by adding, viewing, updating, deleting, and searching products.
+A menu-driven **Inventory Management System** built with Python. Manage a small product catalogue, search products, and track stock quantities. Data is saved locally in JSON so it remains available after the program closes.
 
-It is a beginner-friendly project that demonstrates the use of:
-- Python Functions
-- Lists and Dictionaries
-- CRUD Operations
-- Lambda Functions
-- `filter()` and `map()`
-- User Input Handling
+## Features
+- View all products in a formatted table
+- Add products with unique IDs
+- Update stock quantities
+- Delete products by ID
+- Search products by name or category
+- View products currently in stock
+- Save and reload inventory using `inventory.json`
+- Validate common input errors and handle missing records
 
----
+## Tech stack and concepts
+- Python 3, JSON and file handling
+- Functions, lists, and dictionaries
+- CRUD operations, filtering, loops, and conditionals
+- Input validation
 
-## 🚀 Features
-
-- 📋 View all products
-- ➕ Add a new product
-- 📦 Update product stock
-- ❌ Delete a product by ID
-- 🔍 Search product by name
-- 🏷️ Search product by category
-- 🚪 Exit the application
-
----
-
-## 🛠️ Technologies Used
-
-- Python 3.x
-- Command Line Interface (CLI)
-
----
-
-## 📂 Project Structure
-
-```
+## Project structure
+```text
 Inventory-Management-System/
-│
-├── main.py          # Main Python program
-├── README.md        # Project Documentation
+├── ims.py
+├── inventory.json (created automatically on first run)
+└── README.md
 ```
 
----
-
-## ▶️ How to Run
-
-1. Clone this repository
-
+## Run locally
 ```bash
-git clone https://github.com/your-username/Inventory-Management-System.git
-```
-
-2. Open the project folder
-
-```bash
+git clone https://github.com/somyachoukse15/Inventory-Management-System.git
 cd Inventory-Management-System
+python ims.py
 ```
+No third-party packages are required. The application creates `inventory.json` with sample products on the first run.
 
-3. Run the program
+## Data storage
+Changes are written to `inventory.json` after adding, updating, or deleting products.
 
-```bash
-python main.py
-```
+## Current scope
+This is a local command-line learning project. It is not a production inventory platform and does not include a database server, user accounts, barcode support, or a graphical interface.
 
----
+## Possible next improvements
+- Add low-stock alerts and product sorting
+- Add CSV export and import
+- Use SQLite for structured storage
+- Add automated tests
+- Build a dashboard for inventory analytics
 
-## 📌 Menu
+## Author
+**Somya Choukse** — B.Tech CSE, Data Science
 
-```
-INVENTORY MANAGEMENT SYSTEM
-
-1. View Product Details
-2. Add Product
-3. Update Stock
-4. Delete Product
-5. Search Product by Name
-6. Search Product by Category
-7. Exit
-```
-
----
-
-## 📊 Sample Product Data
-
-| ID | Product | Category | Price | Stock |
-|----|---------|----------|-------|-------|
-|101|M3 Pro MacBook|Electronics|1999.99|12|
-|102|MX Master 3S Mouse|Electronics|99.99|45|
-|103|Ergonomic Desk Chair|Furniture|349.50|8|
-|104|34" UltraWide Monitor|Electronics|699.00|0|
-|105|Keychron Keyboard|Electronics|129.99|25|
-
----
-
-## 💻 Concepts Used
-
-- Functions
-- Lists
-- Dictionaries
-- CRUD Operations
-- `filter()`
-- `map()`
-- Lambda Functions
-- Loops
-- Conditional Statements
-- Exception Handling
-
----
-
-## 📈 Future Improvements
-
-- Store data in a JSON or CSV file
-- Database integration (SQLite/MySQL)
-- Update product price
-- View only in-stock products
-- Sort products by price or rating
-- Prevent duplicate Product IDs
-- Better input validation
-- User authentication
-- GUI using Tkinter or PyQt
-
----
-
-## 📷 Example Output
-
-```
-INVENTORY MANAGEMENT SYSTEM
-
-Press 1 to view product details
-Press 2 to add product
-Press 3 to update stock
-Press 4 to delete product
-Press 5 to search product by name
-Press 6 to search product by category
-
-Enter your choice:
-```
-
----
-
-## 🎯 Learning Outcomes
-
-This project helps beginners understand:
-
-- Python programming fundamentals
-- Inventory management logic
-- Data manipulation using lists and dictionaries
-- Functional programming with `map()` and `filter()`
-- Building menu-driven applications
-
----
-
-## 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome!
-
-1. Fork the repository
-2. Create a new branch
-3. Commit your changes
-4. Push the branch
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is open source and available under the **MIT License**.
-
----
-
-### ⭐ If you found this project useful, consider giving it a star!
+[GitHub Profile](https://github.com/somyachoukse15)
